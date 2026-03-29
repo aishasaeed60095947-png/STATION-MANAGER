@@ -1,0 +1,10 @@
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.log
